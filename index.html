@@ -5,8 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="google-site-verification" content="NsCjIdJ8ZunQBvHqDu9uLkr0hQ3fWSzFgqZRwCeGf-o" />
-    <title>تقرير حالة عميل Loulos</title>
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2310b981' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z'/%3E%3Cpath d='M3 6h18'/%3E%3Cpath d='M16 10a4 4 0 0 1-8 0'/%3E%3C/svg%3E">
+    <title>تقرير حالة عميل – تذكارات طويق</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236366f1' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect width='20' height='14' x='2' y='7' rx='2' ry='2'/%3E%3Cpath d='M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16'/%3E%3C/svg%3E">
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <script src="https://unpkg.com/lucide@latest"></script>
@@ -19,38 +19,53 @@
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
+        
+        /* Custom Scrollbar for the mockup */
+        .mockup-scrollbar::-webkit-scrollbar {
+            width: 8px;
+        }
+        .mockup-scrollbar::-webkit-scrollbar-track {
+            background: #f1f5f9; 
+        }
+        .mockup-scrollbar::-webkit-scrollbar-thumb {
+            background: #cbd5e1; 
+            border-radius: 4px;
+        }
+        .mockup-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8; 
+        }
     </style>
 </head>
 
 <body class="bg-slate-50 text-slate-800">
 
     <!-- Header -->
-    <header class="bg-slate-900 text-white shadow-lg border-b-4 border-emerald-500 relative overflow-hidden">
+    <header class="bg-slate-900 text-white shadow-lg border-b-4 border-amber-500 relative overflow-hidden">
         <!-- Background Pattern -->
         <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(circle at 2px 2px, white 1px, transparent 0); background-size: 24px 24px;"></div>
         
         <div class="container mx-auto px-4 py-10 relative z-10">
             <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
                 <div>
-                    <div class="inline-flex items-center gap-2 bg-blue-500/20 text-blue-400 px-3 py-1 rounded-full text-xs font-bold mb-4 border border-blue-500/30">
-                        <i data-lucide="activity" class="w-3 h-3"></i> قيد التنفيذ والمتابعة
+                    <div class="inline-flex items-center gap-2 bg-emerald-500/20 text-emerald-400 px-3 py-1 rounded-full text-xs font-bold mb-4 border border-emerald-500/30">
+                        <i data-lucide="check-circle" class="w-3 h-3"></i> في المراحل النهائية
                     </div>
                     <h1 class="text-3xl md:text-5xl font-black mb-4 tracking-wide leading-tight">
-                        تقرير حالة العميل <br>
-                        <span class="text-emerald-400">Loulos <span class="text-2xl text-slate-400 font-bold">(Grean Bean سابقاً)</span></span>
+                        تقرير حالة عميل <br>
+                        <span class="text-amber-400">تذكارات طويق (Tuwaiq Souvenirs)</span>
                     </h1>
                     <div class="flex flex-col gap-2 mt-4">
-                        <a href="https://txq4kf.zid.store/" target="_blank" class="text-slate-300 hover:text-white transition-colors flex items-center gap-2 text-sm bg-white/5 w-fit px-4 py-2 rounded-lg border border-white/10 hover:bg-white/10">
-                            <i data-lucide="globe" class="w-4 h-4 text-emerald-400"></i>
-                            رابط المتجر: txq4kf.zid.store
+                        <a href="https://tuwaiqsouvenirs.com/" target="_blank" class="text-slate-300 hover:text-white transition-colors flex items-center gap-2 text-sm bg-white/5 w-fit px-4 py-2 rounded-lg border border-white/10 hover:bg-white/10">
+                            <i data-lucide="globe" class="w-4 h-4 text-amber-400"></i>
+                            رابط المتجر: tuwaiqsouvenirs.com
                         </a>
                     </div>
                 </div>
                 <div class="flex flex-col gap-3 text-left md:text-right mt-4 md:mt-0 w-full md:w-auto">
-                    <div class="bg-slate-800/80 px-6 py-4 rounded-xl backdrop-blur-sm border border-slate-700">
-                        <span class="text-sm text-slate-400 block mb-1">حالة المشروع</span>
+                    <div class="bg-blue-900/40 px-6 py-4 rounded-xl backdrop-blur-sm border border-blue-500/30">
+                        <span class="text-sm text-blue-200 block mb-1">حالة المشروع</span>
                         <span class="font-bold text-white text-lg flex items-center gap-2">
-                            <i data-lucide="loader-2" class="w-5 h-5 text-blue-400 animate-spin"></i> جاري تصميم الهوية والواجهة
+                            <i data-lucide="rocket" class="w-5 h-5 text-blue-400"></i> جاري استكمال المحتوى واللمسات الأخيرة قبل الإطلاق
                         </span>
                     </div>
                 </div>
@@ -60,7 +75,7 @@
 
     <main class="container mx-auto px-4 py-10 space-y-10">
 
-        <!-- 0. Required Services (Kept as requested) -->
+        <!-- 1. Required Services (Kept as requested) -->
         <section class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden relative">
             <div class="absolute top-0 right-0 w-2 h-full bg-slate-800"></div>
             <div class="p-6 md:p-8">
@@ -88,58 +103,74 @@
             </div>
         </section>
 
-        <!-- 1. Client Brief -->
-        <section class="bg-amber-50/50 rounded-2xl shadow-sm border border-amber-100 overflow-hidden relative">
-            <div class="absolute top-0 right-0 w-2 h-full bg-amber-500"></div>
+        <!-- 2. Client Overview -->
+        <section class="bg-cyan-50/30 rounded-2xl shadow-sm border border-cyan-100 overflow-hidden relative">
+            <div class="absolute top-0 right-0 w-2 h-full bg-cyan-500"></div>
             <div class="p-6 md:p-8">
-                <div class="flex items-center gap-4 mb-6 border-b border-amber-100 pb-6">
-                    <div class="w-14 h-14 bg-amber-100 rounded-2xl flex items-center justify-center border border-amber-200 shrink-0">
-                        <i data-lucide="history" class="w-7 h-7 text-amber-600"></i>
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="w-14 h-14 bg-cyan-100 rounded-2xl flex items-center justify-center border border-cyan-200 shrink-0">
+                        <i data-lucide="user" class="w-7 h-7 text-cyan-600"></i>
                     </div>
                     <div>
-                        <span class="text-sm font-bold text-amber-600 mb-1 block">أولاً</span>
-                        <h2 class="text-2xl font-black text-slate-800">نبذة عن حالة العميل وتطوراتها</h2>
+                        <h2 class="text-2xl font-black text-slate-800">نبذة عن العميل</h2>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-5 rounded-xl border border-cyan-100 shadow-sm mt-4">
+                    <p class="text-slate-700 leading-relaxed">
+                        خلال اجتماع البريف، أوضح العميل أن المتجر يمثل خلاصة <strong>مسيرة فنية تمتد لأكثر من 20 عامًا</strong>، مما يعكس القيمة الكبيرة للمشروع بالنسبة له. بناءً على ذلك، تم التعامل مع المشروع بأعلى درجات الاهتمام والتركيز لضمان تقديم متجر يليق بتاريخ العميل ورؤيته.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Challenges -->
+        <section class="bg-red-50/30 rounded-2xl shadow-sm border border-red-100 overflow-hidden relative">
+            <div class="absolute top-0 right-0 w-2 h-full bg-red-500"></div>
+            <div class="p-6 md:p-8">
+                <div class="flex items-center gap-4 mb-8 border-b border-red-100 pb-6">
+                    <div class="w-14 h-14 bg-red-100 rounded-2xl flex items-center justify-center border border-red-200 shrink-0">
+                        <i data-lucide="target" class="w-7 h-7 text-red-600"></i>
+                    </div>
+                    <div>
+                        <h2 class="text-2xl font-black text-slate-800">التحديات التي واجهتنا</h2>
                     </div>
                 </div>
 
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    <!-- Brand Shift -->
-                    <div class="bg-white p-5 rounded-xl border border-amber-100 shadow-sm">
-                        <div class="w-10 h-10 bg-amber-50 rounded-lg flex items-center justify-center mb-4 border border-amber-100">
-                            <i data-lucide="refresh-cw" class="w-5 h-5 text-amber-600"></i>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="bg-white p-5 rounded-xl border border-red-100 shadow-sm flex items-start gap-4">
+                        <div class="bg-red-50 p-2 rounded-lg text-red-500 shrink-0"><i data-lucide="trending-up" class="w-5 h-5"></i></div>
+                        <div>
+                            <h3 class="font-bold text-slate-800 mb-1">سقف التوقعات</h3>
+                            <p class="text-sm text-slate-600">ارتفاع سقف التوقعات نظرًا لأهمية المشروع الكبيرة بالنسبة للعميل.</p>
                         </div>
-                        <h3 class="font-bold text-slate-800 mb-2">تغيير الهوية التجارية</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed">
-                            بدأ العميل بهوية تجارية باسم <strong class="text-slate-800">Grean Bean</strong>، ثم قرر لاحقًا تغيير الهوية التجارية بالكامل إلى <strong class="text-emerald-600">Loulos</strong> بعد مرور فترة من بدء العمل.
-                        </p>
                     </div>
-
-                    <!-- Logo Transformation -->
-                    <div class="bg-white p-5 rounded-xl border border-amber-100 shadow-sm">
-                        <div class="w-10 h-10 bg-amber-50 rounded-lg flex items-center justify-center mb-4 border border-amber-100">
-                            <i data-lucide="pen-tool" class="w-5 h-5 text-amber-600"></i>
+                    <div class="bg-white p-5 rounded-xl border border-red-100 shadow-sm flex items-start gap-4">
+                        <div class="bg-red-50 p-2 rounded-lg text-red-500 shrink-0"><i data-lucide="palette" class="w-5 h-5"></i></div>
+                        <div>
+                            <h3 class="font-bold text-slate-800 mb-1">الهوية الفنية</h3>
+                            <p class="text-sm text-slate-600">الحاجة الماسة إلى إبراز الهوية الفنية والخبرة الممتدة عبر تصميم وتجربة مستخدم (UX/UI) مميزة.</p>
                         </div>
-                        <h3 class="font-bold text-slate-800 mb-2">من رسم يدوي إلى احترافي</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed">
-                            تم إرسال الاسم والفكرة الجديدة بشكل مبدئي مكتوب يدويًا، وتم تحويلها إلى تصور احترافي من خلال فريق التصميم مع الوصول إلى نتائج مميزة.
-                        </p>
                     </div>
-
-                    <!-- Domain Journey -->
-                    <div class="bg-white p-5 rounded-xl border border-amber-100 shadow-sm">
-                        <div class="w-10 h-10 bg-amber-50 rounded-lg flex items-center justify-center mb-4 border border-amber-100">
-                            <i data-lucide="globe-2" class="w-5 h-5 text-amber-600"></i>
+                    <div class="bg-white p-5 rounded-xl border border-red-100 shadow-sm flex items-start gap-4">
+                        <div class="bg-red-50 p-2 rounded-lg text-red-500 shrink-0"><i data-lucide="users" class="w-5 h-5"></i></div>
+                        <div>
+                            <h3 class="font-bold text-slate-800 mb-1">الاجتماعات المطولة</h3>
+                            <p class="text-sm text-slate-600">تعدد الاجتماعات المطولة للوصول إلى أفضل تصور يحقق رضا العميل التام.</p>
                         </div>
-                        <h3 class="font-bold text-slate-800 mb-2">رحلة اختيار الدومين</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed">
-                            تم رفع تذكرة لحجز الدومين المطلوب وتبين أنه غير متاح. استقر العميل على دومين بديل خارج باقة زد، <strong class="text-slate-800">ثم عاد وطلب الاستمرار على الدومين المتاح ضمن الباقة.</strong>
-                        </p>
+                    </div>
+                    <div class="bg-white p-5 rounded-xl border border-red-100 shadow-sm flex items-start gap-4">
+                        <div class="bg-red-50 p-2 rounded-lg text-red-500 shrink-0"><i data-lucide="file-type-pdf" class="w-5 h-5"></i></div>
+                        <div>
+                            <h3 class="font-bold text-slate-800 mb-1">استخراج المحتوى</h3>
+                            <p class="text-sm text-slate-600">اعتماد جزء من المحتوى على ملفات PDF، مما تطلب وقتًا إضافيًا لاستخراج البيانات وتجهيزها للعرض.</p>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- 2. Setup & SEO -->
+        <!-- 4. What was done: SEO & Setup -->
         <section class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden relative">
             <div class="absolute top-0 right-0 w-2 h-full bg-blue-500"></div>
             <div class="p-6 md:p-8">
@@ -148,137 +179,51 @@
                         <i data-lucide="settings" class="w-7 h-7 text-blue-600"></i>
                     </div>
                     <div>
-                        <span class="text-sm font-bold text-blue-600 mb-1 block">ثانياً</span>
-                        <h2 class="text-2xl font-black text-slate-800">ما تم من حيث إعداد المتجر والـ SEO</h2>
+                        <h2 class="text-2xl font-black text-slate-800">ما تم إنجازه – إعداد المتجر و SEO</h2>
                     </div>
                 </div>
 
-                <div class="flex flex-col lg:flex-row gap-8">
-                    <!-- Tasks List -->
-                    <div class="flex-1">
-                        <h3 class="font-bold text-slate-800 mb-4 flex items-center gap-2">
-                            <i data-lucide="check-square" class="w-5 h-5 text-blue-500"></i> الأعمال المنفذة:
-                        </h3>
-                        <ul class="space-y-4">
-                            <li class="flex items-start gap-3 bg-slate-50 p-3 rounded-lg border border-slate-100">
-                                <i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-500 shrink-0 mt-0.5"></i>
-                                <span class="text-slate-700 text-sm">مراجعة البيانات الأساسية للمتجر والتأكد من اكتمالها.</span>
-                            </li>
-                            <li class="flex items-start gap-3 bg-slate-50 p-3 rounded-lg border border-slate-100">
-                                <i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-500 shrink-0 mt-0.5"></i>
-                                <span class="text-slate-700 text-sm">إضافة واستكمال أي بيانات ناقصة.</span>
-                            </li>
-                            <li class="flex items-start gap-3 bg-slate-50 p-3 rounded-lg border border-slate-100">
-                                <i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-500 shrink-0 mt-0.5"></i>
-                                <span class="text-slate-700 text-sm">إعداد الصفحات القانونية الخاصة بالمتجر.</span>
-                            </li>
-                            <li class="flex items-start gap-3 bg-slate-50 p-3 rounded-lg border border-slate-100">
-                                <i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-500 shrink-0 mt-0.5"></i>
-                                <span class="text-slate-700 text-sm">إعداد شيت خاص بمقترحات الدومينات المناسبة للاسم الجديد Loulos.</span>
-                            </li>
-                            <li class="flex items-start gap-3 bg-slate-50 p-3 rounded-lg border border-slate-100">
-                                <i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-500 shrink-0 mt-0.5"></i>
-                                <span class="text-slate-700 text-sm">استكمال تجهيزات السيو الأساسية الخاصة بالمتجر.</span>
-                            </li>
-                        </ul>
-                    </div>
-
-                    <!-- Links & Notes -->
-                    <div class="w-full lg:w-1/3 space-y-6">
-                        <div class="bg-blue-50/50 p-5 rounded-xl border border-blue-100">
-                            <h3 class="font-bold text-blue-900 mb-4 flex items-center gap-2">
-                                <i data-lucide="link" class="w-5 h-5"></i> روابط الأعمال المنجزة
-                            </h3>
-                            <div class="space-y-3">
-                                <a href="https://docs.google.com/document/d/1vg8fRweN3W2O37aAIVdqDGEeKzHGh-8asN48s4uS1g8/edit?usp=sharing" target="_blank" class="flex flex-col p-3 bg-white border border-blue-200 rounded-lg hover:bg-blue-50 transition-colors group">
-                                    <span class="text-xs text-slate-500 mb-1">ملف Google Docs</span>
-                                    <span class="text-sm font-bold text-blue-700 group-hover:text-blue-800 flex items-center justify-between">
-                                        الصفحات القانونية
-                                        <i data-lucide="external-link" class="w-4 h-4"></i>
-                                    </span>
-                                </a>
-                                <a href="https://docs.google.com/spreadsheets/d/170oMb4j3UCPnBZI7y3SKFWnXeeESnisxazWJgujG4No/edit?usp=sharing" target="_blank" class="flex flex-col p-3 bg-white border border-emerald-200 rounded-lg hover:bg-emerald-50 transition-colors group">
-                                    <span class="text-xs text-slate-500 mb-1">ملف Google Sheets</span>
-                                    <span class="text-sm font-bold text-emerald-700 group-hover:text-emerald-800 flex items-center justify-between">
-                                        مقترحات الدومينات
-                                        <i data-lucide="external-link" class="w-4 h-4"></i>
-                                    </span>
-                                </a>
-                            </div>
-                        </div>
-
-                        <div class="bg-slate-100 p-5 rounded-xl border border-slate-200">
-                            <h4 class="font-bold text-slate-800 mb-2 flex items-center gap-2 text-sm">
-                                <i data-lucide="info" class="w-4 h-4 text-slate-500"></i> ملاحظة حول المتبقي:
-                            </h4>
-                            <p class="text-xs text-slate-600 leading-relaxed">
-                                أعمال هذا القسم لا تستغرق وقتًا فعليًا، وهي حاليًا <strong class="text-slate-800">متوقفة على تطبيق الواجهة واستكمال باقي الأقسام.</strong>
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 3. Creative -->
-        <section class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden relative">
-            <div class="absolute top-0 right-0 w-2 h-full bg-purple-500"></div>
-            <div class="p-6 md:p-8">
-                <div class="flex items-center gap-4 mb-6 border-b border-slate-100 pb-6">
-                    <div class="w-14 h-14 bg-purple-50 rounded-2xl flex items-center justify-center border border-purple-100 shrink-0">
-                        <i data-lucide="palette" class="w-7 h-7 text-purple-600"></i>
-                    </div>
-                    <div>
-                        <span class="text-sm font-bold text-purple-600 mb-1 block">ثالثاً</span>
-                        <h2 class="text-2xl font-black text-slate-800">ما تم من حيث الـ Creative</h2>
-                    </div>
-                </div>
-
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
                     <div class="space-y-4">
                         <div class="flex items-start gap-3">
-                            <div class="bg-purple-100 text-purple-600 p-2 rounded-lg shrink-0 mt-0.5">
-                                <i data-lucide="brush" class="w-5 h-5"></i>
-                            </div>
-                            <div>
-                                <h4 class="font-bold text-slate-800">تصميم الهوية البصرية واللوجو</h4>
-                                <p class="text-slate-600 text-sm mt-1">جاري العمل حالياً على تصميم الهوية البصرية وتنفيذ اللوجو الجديد للمتجر.</p>
-                            </div>
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-blue-500 mt-0.5 shrink-0"></i>
+                            <p class="text-slate-700 text-sm font-semibold">مراجعة بيانات المتجر الأساسية واستكمال أي معلومات ناقصة.</p>
                         </div>
                         <div class="flex items-start gap-3">
-                            <div class="bg-purple-100 text-purple-600 p-2 rounded-lg shrink-0 mt-0.5">
-                                <i data-lucide="layout-template" class="w-5 h-5"></i>
-                            </div>
-                            <div>
-                                <h4 class="font-bold text-slate-800">واجهة المتجر (UI)</h4>
-                                <p class="text-slate-600 text-sm mt-1">يتم تصميم الواجهة الخاصة بالمتجر لتتوافق مع الهوية الجديدة (Loulos).</p>
-                            </div>
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-blue-500 mt-0.5 shrink-0"></i>
+                            <p class="text-slate-700 text-sm font-semibold">إعداد الصفحات القانونية الخاصة بالمتجر.</p>
                         </div>
-                        
-                        <div class="mt-6 bg-purple-50 border border-purple-200 p-4 rounded-xl flex items-start gap-3">
-                            <i data-lucide="calendar-clock" class="w-6 h-6 text-purple-600 shrink-0"></i>
-                            <div>
-                                <strong class="block text-purple-900 mb-1">موعد التسليم المتوقع:</strong>
-                                <p class="text-sm text-purple-700">سيتم إرسال الأعمال النهائية الخاصة بالتصميم للعميل بحد أقصى يوم <strong class="font-black">الأربعاء</strong>.</p>
-                            </div>
+                        <div class="flex items-start gap-3">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-blue-500 mt-0.5 shrink-0"></i>
+                            <p class="text-slate-700 text-sm font-semibold">تجهيز مقترحات للدومينات بناءً على الاسم المطلوب: Tuwaiq Souvenirs.</p>
                         </div>
                     </div>
-
-                    <div class="hidden md:flex justify-center">
-                        <!-- Creative Illustration placeholder -->
-                        <div class="relative w-64 h-64">
-                            <div class="absolute inset-0 bg-purple-100 rounded-full opacity-50 animate-pulse"></div>
-                            <div class="absolute inset-4 bg-purple-200 rounded-full opacity-60"></div>
-                            <div class="absolute inset-0 flex items-center justify-center">
-                                <i data-lucide="swatch-book" class="w-24 h-24 text-purple-500"></i>
+                    
+                    <!-- Links for Setup -->
+                    <div class="bg-slate-50 p-5 rounded-xl border border-slate-100 flex flex-col justify-center gap-4">
+                        <h3 class="font-bold text-slate-800 text-sm mb-1"><i data-lucide="link" class="w-4 h-4 inline-block ml-1 text-blue-500"></i> الروابط والمرفقات</h3>
+                        
+                        <a href="https://docs.google.com/document/d/1ykv7fETyPF_wocz7gQkQh8tY2KcYs84JoaXvME00d6c/edit?usp=sharing" target="_blank" class="flex items-center justify-between p-3 bg-white border border-slate-200 rounded-lg hover:border-blue-300 transition-colors group shadow-sm">
+                            <div class="flex items-center gap-3">
+                                <div class="w-8 h-8 bg-blue-50 text-blue-600 rounded flex items-center justify-center"><i data-lucide="file-text" class="w-4 h-4"></i></div>
+                                <span class="text-sm font-bold text-slate-700">الصفحات القانونية (Docs)</span>
                             </div>
-                        </div>
+                            <i data-lucide="external-link" class="w-4 h-4 text-slate-400 group-hover:text-blue-500"></i>
+                        </a>
+
+                        <a href="https://docs.google.com/spreadsheets/d/1oxDOj05zgHp13ufE7EMuOAIs_RHpktO9/edit?usp=sharing&ouid=106666002779630658165&rtpof=true&sd=true" target="_blank" class="flex items-center justify-between p-3 bg-white border border-slate-200 rounded-lg hover:border-emerald-300 transition-colors group shadow-sm">
+                            <div class="flex items-center gap-3">
+                                <div class="w-8 h-8 bg-emerald-50 text-emerald-600 rounded flex items-center justify-center"><i data-lucide="table" class="w-4 h-4"></i></div>
+                                <span class="text-sm font-bold text-slate-700">مقترحات الدومينات (Sheet)</span>
+                            </div>
+                            <i data-lucide="external-link" class="w-4 h-4 text-slate-400 group-hover:text-emerald-500"></i>
+                        </a>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- 4. Programming -->
+        <!-- 5. What was done: Programming -->
         <section class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden relative">
             <div class="absolute top-0 right-0 w-2 h-full bg-indigo-500"></div>
             <div class="p-6 md:p-8">
@@ -287,100 +232,166 @@
                         <i data-lucide="code-2" class="w-7 h-7 text-indigo-600"></i>
                     </div>
                     <div>
-                        <span class="text-sm font-bold text-indigo-600 mb-1 block">رابعاً</span>
-                        <h2 class="text-2xl font-black text-slate-800">ما تم من قسم البرمجة</h2>
+                        <h2 class="text-2xl font-black text-slate-800">ما تم إنجازه – قسم البرمجة</h2>
                     </div>
                 </div>
 
-                <div class="bg-indigo-50 border border-indigo-100 rounded-xl p-6 flex flex-col md:flex-row items-center gap-6">
-                    <div class="bg-white p-4 rounded-full shadow-sm border border-indigo-100 shrink-0">
-                        <i data-lucide="hourglass" class="w-10 h-10 text-indigo-500"></i>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="flex items-start gap-4 bg-slate-50 p-5 rounded-xl border border-slate-100">
+                        <div class="bg-indigo-100 p-2 rounded-lg text-indigo-600 shrink-0"><i data-lucide="layout-template" class="w-5 h-5"></i></div>
+                        <div>
+                            <h4 class="font-bold text-slate-800 text-sm mb-1">تنفيذ واجهة المتجر</h4>
+                            <p class="text-slate-600 text-sm">تم تنفيذ واجهة المتجر بأفضل صورة ممكنة بما يتناسب مع قيمة العميل ومكانته الفنية العريقة.</p>
+                        </div>
                     </div>
-                    <div>
-                        <h3 class="text-lg font-bold text-indigo-900 mb-2">في انتظار الاعتماد</h3>
-                        <p class="text-slate-700 text-sm leading-relaxed">
-                            نحن في انتظار الانتهاء من تصميم الواجهة (UI) وإرسالها للعميل، <strong class="text-indigo-700">وبمجرد اعتمادها من طرف العميل</strong>، سيتم البدء فوراً في التنفيذ البرمجي واستكمال كافة الأعمال التقنية المتبقية للمتجر.
-                        </p>
+                    
+                    <div class="flex items-start gap-4 bg-slate-50 p-5 rounded-xl border border-slate-100">
+                        <div class="bg-indigo-100 p-2 rounded-lg text-indigo-600 shrink-0"><i data-lucide="check-square" class="w-5 h-5"></i></div>
+                        <div>
+                            <h4 class="font-bold text-slate-800 text-sm mb-1">اللمسات الأخيرة</h4>
+                            <p class="text-slate-600 text-sm">المشروع حاليًا في المراحل النهائية وتتم فيه اللمسات البرمجية والتنسيقية الأخيرة قبل الإطلاق الرسمي.</p>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- 5. Store Managers (Products) -->
+        <!-- 6. What was done: Creative & UI -->
+        <section class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden relative">
+            <div class="absolute top-0 right-0 w-2 h-full bg-purple-500"></div>
+            <div class="p-6 md:p-8 h-full flex flex-col">
+                <div class="flex items-center gap-4 mb-6 border-b border-slate-100 pb-6">
+                    <div class="w-14 h-14 bg-purple-50 rounded-2xl flex items-center justify-center border border-purple-100 shrink-0">
+                        <i data-lucide="pen-tool" class="w-7 h-7 text-purple-600"></i>
+                    </div>
+                    <div>
+                        <h2 class="text-2xl font-black text-slate-800">ما تم إنجازه – القسم الإبداعي (Creative)</h2>
+                    </div>
+                </div>
+
+                <div class="space-y-4 mb-8">
+                    <div class="flex items-start gap-3">
+                        <i data-lucide="sparkles" class="w-5 h-5 text-purple-500 mt-0.5 shrink-0"></i>
+                        <p class="text-slate-700 text-sm font-medium">تصميم واجهة احترافية بعد عدة اجتماعات مطولة مع العميل لضمان الوصول لأفضل نتيجة ممكنة.</p>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <i data-lucide="sparkles" class="w-5 h-5 text-purple-500 mt-0.5 shrink-0"></i>
+                        <p class="text-slate-700 text-sm font-medium">تسليم التصميم للعميل مع تنفيذ عدد من التعديلات المطلوبة للوصول للشكل النهائي.</p>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <i data-lucide="sparkles" class="w-5 h-5 text-purple-500 mt-0.5 shrink-0"></i>
+                        <p class="text-slate-700 text-sm font-medium">إعادة تعديل صور المنتجات بالكامل لتظهر بشكل احترافي وجذاب يتناسب مع الخلفية الفنية للعميل.</p>
+                    </div>
+                </div>
+
+                <div class="border-t border-slate-100 pt-6">
+                    <!-- Home Page Scrollable Mockup -->
+                    <h3 class="font-bold text-slate-800 mb-4 flex items-center gap-2 text-lg">
+                        <i data-lucide="monitor" class="w-6 h-6 text-purple-500"></i> استعراض التصميم (Home Page Mockup)
+                    </h3>
+                    <p class="text-sm text-slate-600 mb-6">تصميم الواجهة المتكاملة التي تم تنفيذها للمتجر. مرر للأسفل لرؤية التصميم بالكامل.</p>
+                    
+                    <div class="rounded-xl overflow-hidden border border-slate-300 shadow-2xl bg-white mx-auto max-w-4xl group relative">
+                        <!-- Browser Header -->
+                        <div class="bg-slate-100 border-b border-slate-300 px-4 py-3 flex items-center gap-4">
+                            <div class="flex gap-2">
+                                <div class="w-3 h-3 rounded-full bg-red-400"></div>
+                                <div class="w-3 h-3 rounded-full bg-amber-400"></div>
+                                <div class="w-3 h-3 rounded-full bg-emerald-400"></div>
+                            </div>
+                            <div class="flex-grow flex justify-center">
+                                <div class="bg-white border border-slate-200 text-slate-500 text-xs px-4 py-1.5 rounded-md flex items-center justify-center gap-2 w-full max-w-sm shadow-sm font-sans" dir="ltr">
+                                    <i data-lucide="lock" class="w-3 h-3 text-emerald-600"></i>
+                                    <span>tuwaiqsouvenirs.com</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Scrollable Area -->
+                        <div class="h-[600px] relative bg-slate-50">
+                            <!-- Overlay Hint -->
+                            <div class="absolute inset-0 pointer-events-none flex items-center justify-center bg-slate-900/10 group-hover:bg-transparent transition-all duration-500 z-10">
+                                <div class="bg-slate-900/80 backdrop-blur-sm text-white px-5 py-3 rounded-full flex items-center gap-3 animate-bounce group-hover:opacity-0 transition-opacity duration-300 shadow-xl">
+                                    <i data-lucide="mouse" class="w-5 h-5"></i>
+                                    <span class="text-sm font-bold">تصفح الملف لأسفل لرؤية التصميم كاملاً</span>
+                                </div>
+                            </div>
+                            
+                            <!-- Design PDF -->
+                            <embed src="./Tuwaiq.pdf#toolbar=0&navpanes=0&scrollbar=1" type="application/pdf" width="100%" height="100%" class="w-full h-full border-0" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. What was done: Store Management -->
         <section class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden relative">
             <div class="absolute top-0 right-0 w-2 h-full bg-teal-500"></div>
             <div class="p-6 md:p-8">
                 <div class="flex items-center gap-4 mb-6 border-b border-slate-100 pb-6">
                     <div class="w-14 h-14 bg-teal-50 rounded-2xl flex items-center justify-center border border-teal-100 shrink-0">
-                        <i data-lucide="package-check" class="w-7 h-7 text-teal-600"></i>
+                        <i data-lucide="package" class="w-7 h-7 text-teal-600"></i>
                     </div>
                     <div>
-                        <span class="text-sm font-bold text-teal-600 mb-1 block">خامساً</span>
-                        <h2 class="text-2xl font-black text-slate-800">ما تم من خلال قسم Store Managers</h2>
+                        <h2 class="text-2xl font-black text-slate-800">ما تم إنجازه – إدارة المتجر (Store Management)</h2>
                     </div>
                 </div>
 
-                <div class="flex flex-col md:flex-row items-center justify-between bg-slate-50 border border-slate-200 rounded-xl p-6 gap-6">
-                    <div class="flex items-center gap-4">
-                        <div class="bg-teal-100 text-teal-700 w-16 h-16 rounded-full flex items-center justify-center shrink-0 border border-teal-200">
-                            <span class="text-2xl font-black">261</span>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-3">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-teal-500 mt-0.5 shrink-0"></i>
+                            <p class="text-slate-700 text-sm font-semibold">رفع جميع المنتجات على المتجر.</p>
                         </div>
-                        <div>
-                            <h3 class="font-bold text-slate-800 text-lg mb-1">المنتجات المرفوعة (مكتمل)</h3>
-                            <p class="text-sm text-slate-600">تم الانتهاء من رفع منتجات العميل بالكامل على المتجر.</p>
+                        <div class="flex items-start gap-3">
+                            <i data-lucide="loader-2" class="w-5 h-5 text-amber-500 mt-0.5 shrink-0 animate-spin"></i>
+                            <p class="text-slate-700 text-sm font-semibold">جاري العمل على استخراج وتجهيز المحتوى النصي، حيث تم تزويده من العميل عبر ملفات PDF.</p>
                         </div>
                     </div>
                     
-                    <a href="https://docs.google.com/spreadsheets/d/1aTOXAAiq2G4e36r1pUwraTmNHQqQIsQR/edit?usp=sharing&ouid=116885583805804346022&rtpof=true&sd=true" target="_blank" class="flex items-center justify-center gap-2 bg-teal-600 hover:bg-teal-700 text-white px-6 py-3 rounded-lg text-sm font-bold transition-colors w-full md:w-auto shadow-sm">
-                        <i data-lucide="file-spreadsheet" class="w-5 h-5"></i> رابط ملف المنتجات المرفوعة
-                    </a>
+                    <!-- Links for Management -->
+                    <div class="bg-slate-50 p-5 rounded-xl border border-slate-100 flex flex-col justify-center gap-4">
+                        <h3 class="font-bold text-slate-800 text-sm mb-1"><i data-lucide="link" class="w-4 h-4 inline-block ml-1 text-teal-500"></i> الروابط والمرفقات</h3>
+                        
+                        <a href="https://docs.google.com/spreadsheets/d/1vjhDE7PvCDEpwfuQnKKPowPiUAFBjAGPFXpiFMMmUX8/edit?usp=sharing" target="_blank" class="flex items-center justify-between p-3 bg-white border border-slate-200 rounded-lg hover:border-teal-300 transition-colors group shadow-sm">
+                            <div class="flex items-center gap-3">
+                                <div class="w-8 h-8 bg-teal-50 text-teal-600 rounded flex items-center justify-center"><i data-lucide="table" class="w-4 h-4"></i></div>
+                                <span class="text-sm font-bold text-slate-700">ملف المنتجات (Sheet)</span>
+                            </div>
+                            <i data-lucide="external-link" class="w-4 h-4 text-slate-400 group-hover:text-teal-500"></i>
+                        </a>
+
+                        <a href="https://drive.google.com/drive/folders/1lB5EZxwd0g1nKU_yH4dw_hJqc4KSxCdV?usp=sharing" target="_blank" class="flex items-center justify-between p-3 bg-white border border-slate-200 rounded-lg hover:border-blue-300 transition-colors group shadow-sm">
+                            <div class="flex items-center gap-3">
+                                <div class="w-8 h-8 bg-blue-50 text-blue-600 rounded flex items-center justify-center"><i data-lucide="folder" class="w-4 h-4"></i></div>
+                                <span class="text-sm font-bold text-slate-700">ملف المحتوى (Drive)</span>
+                            </div>
+                            <i data-lucide="external-link" class="w-4 h-4 text-slate-400 group-hover:text-blue-500"></i>
+                        </a>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <!-- 6. Summary Status -->
+        <!-- 8. Summary Status -->
         <section class="bg-slate-900 rounded-2xl shadow-xl border border-slate-800 overflow-hidden relative text-white">
             <div class="absolute inset-0 opacity-5 pointer-events-none" style="background-image: url('data:image/svg+xml,%3Csvg width=\'60\' height=\'60\' viewBox=\'0 0 60 60\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'none\' fill-rule=\'evenodd\'%3E%3Cg fill=\'%23ffffff\' fill-opacity=\'1\'%3E%3Cpath d=\'M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z\'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E');"></div>
             
             <div class="p-8 md:p-10 relative z-10">
-                <div class="text-center mb-10">
-                    <span class="text-emerald-400 font-bold block mb-2 text-sm">سادساً</span>
+                <div class="text-center mb-8">
                     <h2 class="text-3xl font-black text-white mb-2 flex items-center justify-center gap-3">
-                        <i data-lucide="bar-chart-2" class="w-8 h-8 text-blue-400"></i> الحالة الحالية للمشروع
+                        <i data-lucide="activity" class="w-8 h-8 text-emerald-400"></i> الحالة الحالية للمشروع
                     </h2>
-                    <p class="text-slate-400 max-w-2xl mx-auto">المشروع يسير بشكل جيد، والمرحلة الحالية تعتمد بشكل أساسي على الخطوات المتتالية التالية:</p>
                 </div>
 
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 relative">
-                    <!-- Connector Line (Desktop) -->
-                    <div class="hidden md:block absolute top-1/2 left-8 right-8 h-0.5 bg-slate-800 -translate-y-1/2 z-0"></div>
-
-                    <!-- Step 1 -->
-                    <div class="bg-slate-800 border border-slate-700 p-6 rounded-xl relative z-10 text-center flex flex-col items-center">
-                        <div class="w-12 h-12 bg-purple-500/20 text-purple-400 rounded-full flex items-center justify-center mb-4 border border-purple-500/30">
-                            <span class="font-black">1</span>
-                        </div>
-                        <h3 class="font-bold text-white mb-2">اعتماد الهوية والواجهة</h3>
-                        <p class="text-xs text-slate-400">بانتظار عرضها على العميل يوم الأربعاء والحصول على الاعتماد النهائي.</p>
+                <div class="bg-slate-800/80 rounded-xl border border-slate-700 p-8 text-center max-w-3xl mx-auto">
+                    <div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-amber-500/20 text-amber-400 mb-4">
+                        <i data-lucide="rocket" class="w-8 h-8"></i>
                     </div>
-
-                    <!-- Step 2 -->
-                    <div class="bg-slate-800 border border-slate-700 p-6 rounded-xl relative z-10 text-center flex flex-col items-center">
-                        <div class="w-12 h-12 bg-indigo-500/20 text-indigo-400 rounded-full flex items-center justify-center mb-4 border border-indigo-500/30">
-                            <span class="font-black">2</span>
-                        </div>
-                        <h3 class="font-bold text-white mb-2">بدء البرمجة</h3>
-                        <p class="text-xs text-slate-400">تطبيق التصميمات المعتمدة برمجياً على منصة المتجر.</p>
-                    </div>
-
-                    <!-- Step 3 -->
-                    <div class="bg-slate-800 border border-slate-700 p-6 rounded-xl relative z-10 text-center flex flex-col items-center">
-                        <div class="w-12 h-12 bg-blue-500/20 text-blue-400 rounded-full flex items-center justify-center mb-4 border border-blue-500/30">
-                            <span class="font-black">3</span>
-                        </div>
-                        <h3 class="font-bold text-white mb-2">الأعمال النهائية والربط</h3>
-                        <p class="text-xs text-slate-400">استكمال الإعدادات النهائية وربط العناصر المتبقية للإطلاق.</p>
-                    </div>
+                    <p class="text-slate-300 text-lg leading-relaxed">
+                        المشروع في <strong class="text-amber-400">مراحله النهائية</strong>، وتم إنجاز نسبة كبيرة من الأعمال التشغيلية والتصميمية، مع استمرار العمل على استكمال المحتوى النهائي وتجهيز المتجر للإطلاق.
+                    </p>
                 </div>
             </div>
         </section>
